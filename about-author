@@ -1,0 +1,948 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>About the Author — Emily Roberts | WeGoSlim Wellness Editorial & Research</title>
+
+<meta name="description" content="Meet Emily Roberts, the wellness researcher and editorial reviewer behind WeGoSlim. Learn about our content standards, research approach, and commitment to creating accurate, transparent wellness information.">
+
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+
+<meta name="author" content="Emily Roberts, Wellness Researcher & Content Reviewer">
+
+<link rel="canonical" href="https://wegoslime.com/about-author">
+
+<meta property="og:type" content="profile">
+
+<meta property="og:title" content="About the Author — Emily Roberts | WeGoSlim Wellness Editorial & Research">
+
+<meta property="og:description" content="Discover Emily Roberts' role in reviewing WeGoSlim educational content, including ingredient research, wellness information standards, and our commitment to trustworthy consumer guidance.">
+
+<meta property="og:url" content="https://wegoslime.com/about-author">
+
+<meta property="og:image" content="https://wegoslime.com/assets/images/wegoslim-3-bottles.webp">
+
+<meta property="og:site_name" content="WeGoSlim Official">
+
+<meta name="twitter:card" content="summary_large_image">
+
+<meta name="twitter:title" content="About the Author — Emily Roberts | WeGoSlim Editorial Team">
+
+<meta name="twitter:description" content="Learn about Emily Roberts, the wellness content researcher behind WeGoSlim, and discover our approach to creating reliable, reader-focused supplement information.">
+
+<meta name="twitter:image" content="https://wegoslime.com/assets/images/wegoslim-3-bottles.webp">
+
+<link rel="shortcut icon" href="./assets/images/favicon.webp" type="image/x-icon">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Emily Roberts",
+  "jobTitle": "Wellness Researcher & Supplement Content Reviewer",
+  "description": "Emily Roberts is a wellness researcher and editorial reviewer focused on dietary supplements, ingredient research, nutrition education, and creating clear, evidence-informed content that helps readers make informed wellness decisions.",
+  "url": "https://wegoslime.com/about-author",
+  "worksFor": {
+    "@type": "Organization",
+    "name": "WeGoSlim Wellness",
+    "url": "https://wegoslime.com/"
+  },
+  "knowsAbout": [
+    "Dietary Supplements",
+    "Wellness Research",
+    "Nutrition Education",
+    "Natural Ingredients",
+    "Weight Management",
+    "Healthy Lifestyle Practices",
+    "Supplement Safety Information"
+  ]
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://wegoslime.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "About the Author",
+      "item": "https://wegoslime.com/about-author"
+    }
+  ]
+}
+</script>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="./assets/css/pages.css"/>
+<link rel="stylesheet" href="./assets/css/styles.css"/>
+
+<style>
+/* ── Author page extras ── */
+.author-hero-wrap {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 56px 5vw 64px;
+  display: grid;
+  grid-template-columns: 200px 1fr;
+  gap: 48px;
+  align-items: center;
+}
+.author-avatar-large {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #A8710B 0%, #e8a020 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 72px;
+  font-weight: 900;
+  color: #fff;
+  flex-shrink: 0;
+  letter-spacing: -2px;
+  box-shadow: 0 8px 32px rgba(168,113,11,.25);
+}
+.author-hero-name {
+  font-size: clamp(28px, 3.5vw, 42px);
+  font-weight: 900;
+  color: #fff;
+  letter-spacing: -1px;
+  line-height: 1.1;
+  margin-bottom: 6px;
+}
+.author-hero-title {
+  font-size: 18px;
+  color: #a8d8c0;
+  font-weight: 700;
+  margin-bottom: 16px;
+}
+.author-hero-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+.author-meta-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  font-weight: 700;
+  color: #fff;
+  background: rgba(255,255,255,.12);
+  border: 1px solid rgba(255,255,255,.2);
+  border-radius: 50px;
+  padding: 5px 13px;
+}
+.author-meta-pill i { color: #a8d8c0; font-size: 12px; }
+
+.author-body {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 5vw 80px;
+}
+
+/* Expertise grid */
+.expertise-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  margin: 28px 0;
+}
+.expertise-card {
+  background: var(--cream);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 22px 18px;
+  text-align: center;
+  transition: transform .2s, box-shadow .2s;
+}
+.expertise-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 24px rgba(0,0,0,.07);
+}
+.expertise-card i {
+  font-size: 32px;
+  color: var(--green);
+  margin-bottom: 12px;
+}
+.expertise-card h4 {
+  font-size: 16px;
+  font-weight: 800;
+  color: var(--text);
+  margin-bottom: 6px;
+}
+.expertise-card p {
+  font-size: 14px;
+  color: var(--light);
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* Editorial standards table */
+.editorial-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 20px 0;
+  font-size: 16px;
+}
+.editorial-table th {
+  text-align: left;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: var(--green-dark);
+  padding: 10px 14px;
+  background: var(--green-light);
+  border-bottom: 2px solid #c5e0d3;
+}
+.editorial-table td {
+  padding: 13px 14px;
+  color: var(--muted);
+  border-bottom: 1px solid var(--border);
+  vertical-align: top;
+  line-height: 1.7;
+}
+.editorial-table td:first-child {
+  font-weight: 800;
+  color: var(--text);
+  white-space: nowrap;
+  width: 30%;
+}
+.editorial-table tr:last-child td { border-bottom: none; }
+
+/* Timeline */
+.timeline {
+  position: relative;
+  padding-left: 28px;
+  margin: 24px 0;
+}
+.timeline::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 8px;
+  bottom: 8px;
+  width: 2px;
+  background: linear-gradient(to bottom, var(--green), var(--amber));
+  border-radius: 2px;
+}
+.timeline-item {
+  position: relative;
+  margin-bottom: 28px;
+}
+.timeline-item:last-child { margin-bottom: 0; }
+.timeline-item::before {
+  content: '';
+  position: absolute;
+  left: -35px;
+  top: 6px;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: var(--green);
+  border: 3px solid #fff;
+  box-shadow: 0 0 0 2px var(--green);
+}
+.timeline-year {
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: var(--green);
+  margin-bottom: 3px;
+}
+.timeline-title {
+  font-size: 17px;
+  font-weight: 800;
+  color: var(--text);
+  margin-bottom: 4px;
+}
+.timeline-desc {
+  font-size: 15px;
+  color: var(--muted);
+  line-height: 1.7;
+}
+
+/* Research methodology */
+.method-steps {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin: 20px 0;
+}
+.method-step {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 18px 20px;
+}
+.method-num {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: var(--green);
+  color: #fff;
+  font-size: 16px;
+  font-weight: 900;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+.method-text h4 {
+  font-size: 16px;
+  font-weight: 800;
+  color: var(--text);
+  margin-bottom: 3px;
+}
+.method-text p {
+  font-size: 15px;
+  color: var(--muted);
+  line-height: 1.65;
+  margin: 0;
+}
+
+/* Disclaimer banner */
+.author-disclaimer {
+  background: var(--amber-light);
+  border: 1.5px solid var(--amber);
+  border-radius: var(--radius-lg);
+  padding: 22px 24px;
+  margin-top: 40px;
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+}
+.author-disclaimer i {
+  font-size: 22px;
+  color: var(--amber);
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+.author-disclaimer p {
+  font-size: 15px;
+  color: #7a4a00;
+  line-height: 1.75;
+  margin: 0;
+}
+
+/* Responsive */
+@media (max-width: 680px) {
+  .author-hero-wrap {
+    grid-template-columns: 1fr;
+    text-align: center;
+    padding: 40px 5vw 50px;
+  }
+  .author-avatar-large {
+    width: 140px;
+    height: 140px;
+    font-size: 52px;
+    margin: 0 auto;
+  }
+  .author-hero-meta { justify-content: center; }
+  .expertise-grid { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 480px) {
+  .expertise-grid { grid-template-columns: 1fr; }
+  .editorial-table td:first-child { white-space: normal; }
+}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-inner">
+    <a href="https://wegoslime.com/" class="nav-logo">WeGoSlim</a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="https://wegoslime.com/#how-it-works">How It Works</a></li>
+      <li><a href="https://wegoslime.com/#ingredients">Ingredients</a></li>
+      <li><a href="https://wegoslime.com/#reviews">Reviews</a></li>
+      <li><a href="https://wegoslime.com/#faq">FAQ</a></li>
+    </ul>
+    <div class="nav-right">
+      <a href="https://wegoslime.com/order" aria-label="Order"><i class="fa-solid fa-bag-shopping"></i></a>
+      <button class="nav-burger" id="navBurger" aria-label="Toggle menu"><i class="fa-solid fa-bars"></i></button>
+    </div>
+  </div>
+</nav>
+
+<!-- BREADCRUMB -->
+<div class="page-breadcrumb">
+  <div class="page-breadcrumb-inner">
+    <a href="https://wegoslime.com/">Home</a>
+    <i class="fa-solid fa-chevron-right"></i>
+    <span>About the Author</span>
+  </div>
+</div>
+
+<!-- AUTHOR HERO (dark bg, uses page-hero color) -->
+<div style="background:var(--green-dark)">
+  <div class="author-hero-wrap">
+
+    <div class="author-avatar-large">ER</div>
+
+    <div>
+      <div class="author-hero-name">Emily Roberts</div>
+      <div class="author-hero-title">Wellness Research Writer &amp; Supplement Content Reviewer</div>
+
+      <div class="author-hero-meta">
+        <span class="author-meta-pill"><i class="fa-solid fa-award"></i> Wellness Research Experience</span>
+        <span class="author-meta-pill"><i class="fa-solid fa-leaf"></i> Ingredient Research Specialist</span>
+        <span class="author-meta-pill"><i class="fa-solid fa-file-lines"></i> Educational Wellness Content</span>
+        <span class="author-meta-pill"><i class="fa-solid fa-clock-rotate-left"></i> Updated: July 2026</span>
+      </div>
+
+      <p style="font-size:17px;color:#a8d8c0;line-height:1.75;margin:0">
+        Emily Roberts is a wellness researcher and editorial reviewer focused on creating clear, reliable, and reader-friendly content about dietary supplements, natural ingredients, nutrition, and healthy lifestyle choices. Her work with WeGoSlim involves reviewing ingredient information, analyzing available research, and transforming complex wellness topics into practical guidance that is easy for readers to understand. Each piece of content follows a careful editorial approach that values accuracy, transparency, and responsible communication while helping consumers make informed decisions about their wellness journey. Emily's goal is to provide balanced educational information without unrealistic promises or unsupported health claims.
+      </p>
+    </div>
+
+  </div>
+</div>
+
+<!-- MAIN BODY -->
+<div class="author-body">
+
+<!-- About -->
+<div class="legal-section" style="margin-top:48px">
+  <h2><i class="fa-solid fa-user"></i> About The WeGoSlim Editorial Team</h2>
+
+  <p>
+    The WeGoSlim editorial team focuses on creating clear, helpful, and trustworthy wellness content for readers interested in healthy weight management, nutrition, lifestyle improvement, and dietary supplement education. Our content process combines ingredient research, publicly available scientific information, manufacturer details, and responsible health communication practices to provide balanced information about WeGoSlim and related wellness topics.
+  </p>
+
+  <p>
+    Our goal is to help readers better understand wellness products without confusing marketing language or unrealistic expectations. We believe informed decisions come from transparency, accurate information, and a clear understanding of how lifestyle habits, nutrition choices, and dietary supplements can work together as part of a personal wellness routine.
+  </p>
+
+  <p>
+    The WeGoSlim editorial process includes reviewing ingredient information, analyzing product details, checking available research, and presenting information in a simple format that everyday readers can understand. Every piece of content is created with a focus on accuracy, readability, and responsible wellness education while avoiding unsupported health promises.
+  </p>
+
+  <div class="legal-highlight">
+    <strong>Editorial Commitment:</strong> The WeGoSlim editorial team reviews content for accuracy, clarity, transparency, and user value. Our mission is to provide reliable wellness information that helps readers make thoughtful decisions based on education and awareness.
+  </div>
+</div>
+
+
+<!-- Areas of Expertise -->
+<div class="legal-section">
+  <h2><i class="fa-solid fa-star"></i> Areas of Expertise</h2>
+
+  <p>
+    The WeGoSlim content team specializes in researching and explaining important areas of nutrition, wellness, supplement education, and healthy lifestyle practices.
+  </p>
+
+  <div class="expertise-grid">
+
+    <div class="expertise-card">
+      <i class="fa-solid fa-flask-vial"></i>
+      <h4>Supplement Research & Analysis</h4>
+      <p>
+        Reviewing dietary supplement formulas, ingredient profiles, product information, and available research to create accurate and informative wellness resources.
+      </p>
+    </div>
+
+    <div class="expertise-card">
+      <i class="fa-solid fa-leaf"></i>
+      <h4>Ingredient Education</h4>
+      <p>
+        Exploring natural ingredients, plant-based compounds, vitamins, minerals, and nutritional components commonly used in modern wellness formulas.
+      </p>
+    </div>
+
+    <div class="expertise-card">
+      <i class="fa-solid fa-scale-balanced"></i>
+      <h4>Healthy Weight Management</h4>
+      <p>
+        Creating educational content about balanced nutrition, active lifestyle habits, metabolism support, and sustainable approaches to wellness goals.
+      </p>
+    </div>
+
+    <div class="expertise-card">
+      <i class="fa-solid fa-chart-line"></i>
+      <h4>Product Information Review</h4>
+      <p>
+        Evaluating product details, ingredient transparency, purchasing information, and customer-focused features through an objective editorial approach.
+      </p>
+    </div>
+
+    <div class="expertise-card">
+      <i class="fa-solid fa-book-open"></i>
+      <h4>Wellness Content Development</h4>
+      <p>
+        Turning complex nutrition topics into simple, engaging, and easy-to-follow educational content designed for everyday readers.
+      </p>
+    </div>
+
+    <div class="expertise-card">
+      <i class="fa-solid fa-shield-heart"></i>
+      <h4>Trust & Editorial Standards</h4>
+      <p>
+        Following responsible publishing practices that prioritize transparency, accuracy, helpful information, and user-first content quality.
+      </p>
+    </div>
+
+  </div>
+</div>
+
+
+<!-- Background & Timeline -->
+<div class="legal-section">
+
+  <h2><i class="fa-solid fa-timeline"></i> Our Editorial Journey</h2>
+
+  <p>
+    The WeGoSlim editorial approach has been built around continuous research, improving wellness education, and creating content that supports better understanding of dietary supplements and healthy lifestyle choices.
+  </p>
+
+  <div class="timeline">
+
+    <div class="timeline-item">
+      <div class="timeline-year">2019</div>
+      <div class="timeline-title">Started Wellness Content Research</div>
+      <div class="timeline-desc">
+        Began exploring nutrition topics, supplement ingredients, lifestyle habits, and publicly available wellness information to understand the needs of health-conscious readers.
+      </div>
+    </div>
+
+
+    <div class="timeline-item">
+      <div class="timeline-year">2020–2021</div>
+      <div class="timeline-title">Expanded Ingredient Knowledge</div>
+      <div class="timeline-desc">
+        Continued researching botanical ingredients, nutritional compounds, weight management topics, and wellness trends to create more informative educational resources.
+      </div>
+    </div>
+
+
+    <div class="timeline-item">
+      <div class="timeline-year">2022</div>
+      <div class="timeline-title">Established Editorial Review Practices</div>
+      <div class="timeline-desc">
+        Developed a structured content review process focused on accuracy, transparency, readability, and responsible communication across wellness topics.
+      </div>
+    </div>
+
+
+    <div class="timeline-item">
+      <div class="timeline-year">2023–2024</div>
+      <div class="timeline-title">Created Consumer-Focused Wellness Guides</div>
+      <div class="timeline-desc">
+        Produced educational resources covering supplement ingredients, healthy lifestyle strategies, nutrition awareness, and product information for online readers.
+      </div>
+    </div>
+
+
+    <div class="timeline-item">
+      <div class="timeline-year">2025</div>
+      <div class="timeline-title">Developed The WeGoSlim Content Framework</div>
+      <div class="timeline-desc">
+        Introduced a stronger editorial approach focused on transparency, user experience, helpful product education, and high-quality wellness communication.
+      </div>
+    </div>
+
+
+    <div class="timeline-item">
+      <div class="timeline-year">2026</div>
+      <div class="timeline-title">Ongoing Research & Content Improvement</div>
+      <div class="timeline-desc">
+        Continues reviewing emerging wellness information, ingredient updates, and industry developments to keep WeGoSlim content accurate, useful, and aligned with modern quality standards.
+      </div>
+    </div>
+
+  </div>
+
+</div>
+<!-- Background & Timeline -->
+<div class="legal-section">
+  <h2><i class="fa-solid fa-timeline"></i> Our Professional Journey</h2>
+
+  <p>
+    Explore the milestones behind the WeGoSlim editorial approach, from wellness research and supplement education to creating transparent, easy-to-understand content designed to help readers make informed decisions about healthy lifestyle choices.
+  </p>
+
+  <div class="timeline">
+
+    <div class="timeline-item">
+      <div class="timeline-year">2019</div>
+      <div class="timeline-title">Started Exploring Nutrition & Wellness Topics</div>
+      <div class="timeline-desc">
+        Began researching nutrition education, dietary supplements, ingredient information, and healthy lifestyle practices by reviewing publicly available scientific resources and trusted wellness publications.
+      </div>
+    </div>
+
+    <div class="timeline-item">
+      <div class="timeline-year">2020</div>
+      <div class="timeline-title">Developed Supplement Research Guidelines</div>
+      <div class="timeline-desc">
+        Created a structured approach for evaluating wellness products by focusing on ingredient transparency, formulation details, available research, and providing clear educational value for consumers.
+      </div>
+    </div>
+
+    <div class="timeline-item">
+      <div class="timeline-year">2021–2022</div>
+      <div class="timeline-title">Expanded Natural Ingredient Research</div>
+      <div class="timeline-desc">
+        Continued studying plant-based ingredients, nutritional compounds, metabolism-related wellness topics, and commonly used supplement components to improve the quality of educational content.
+      </div>
+    </div>
+
+    <div class="timeline-item">
+      <div class="timeline-year">2023</div>
+      <div class="timeline-title">Created Consumer-Focused Wellness Content</div>
+      <div class="timeline-desc">
+        Published detailed wellness resources focused on supplement education, ingredient explanations, healthy habits, and practical lifestyle information written in a simple and reader-friendly format.
+      </div>
+    </div>
+
+    <div class="timeline-item">
+      <div class="timeline-year">2025</div>
+      <div class="timeline-title">Established The WeGoSlim Editorial Framework</div>
+      <div class="timeline-desc">
+        Introduced a dedicated content review system focused on accuracy, transparency, responsible wellness communication, and creating helpful resources that support better purchasing decisions.
+      </div>
+    </div>
+
+    <div class="timeline-item">
+      <div class="timeline-year">2026</div>
+      <div class="timeline-title">Ongoing Research & Content Improvements</div>
+      <div class="timeline-desc">
+        Continues reviewing new wellness information, ingredient updates, and industry developments to maintain accurate, useful, and trustworthy WeGoSlim educational content.
+      </div>
+    </div>
+
+  </div>
+</div>
+
+
+<!-- Research Methodology -->
+<div class="legal-section">
+  <h2><i class="fa-solid fa-microscope"></i> Editorial Research Methodology</h2>
+
+  <p>
+    WeGoSlim content follows a careful research and review process designed to provide readers with accurate, transparent, and easy-to-understand wellness information. Our editorial approach focuses on helping users understand products, ingredients, and healthy lifestyle practices without relying on exaggerated claims or misleading statements.
+  </p>
+
+  <div class="method-steps">
+
+    <div class="method-step">
+      <div class="method-num">1</div>
+      <div class="method-text">
+        <h4>Product & Ingredient Review</h4>
+        <p>
+          We analyze available product details, ingredient information, formulation concepts, and supporting resources to provide balanced explanations about WeGoSlim and its wellness-focused approach.
+        </p>
+      </div>
+    </div>
+
+
+    <div class="method-step">
+      <div class="method-num">2</div>
+      <div class="method-text">
+        <h4>Research-Based Content Development</h4>
+        <p>
+          Our content is created using publicly available research, nutrition references, manufacturer information, and reliable educational sources to maintain accuracy and clarity.
+        </p>
+      </div>
+    </div>
+
+
+    <div class="method-step">
+      <div class="method-num">3</div>
+      <div class="method-text">
+        <h4>Transparency & Information Checking</h4>
+        <p>
+          Product descriptions, ingredient details, usage information, and customer-related policies are reviewed carefully to help readers access clear and reliable information before making decisions.
+        </p>
+      </div>
+    </div>
+
+
+    <div class="method-step">
+      <div class="method-num">4</div>
+      <div class="method-text">
+        <h4>Regular Content Maintenance</h4>
+        <p>
+          We review published pages periodically to improve accuracy, update relevant details, and ensure readers receive current information about wellness topics and product updates.
+        </p>
+      </div>
+    </div>
+
+
+    <div class="method-step">
+      <div class="method-num">5</div>
+      <div class="method-text">
+        <h4>Responsible Editorial Practices</h4>
+        <p>
+          WeGoSlim maintains a user-first publishing approach by separating educational information from promotional content and clearly disclosing any applicable affiliate relationships.
+        </p>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+
+<!-- Editorial Standards -->
+<div class="legal-section">
+  <h2><i class="fa-solid fa-shield-halved"></i> Editorial Standards</h2>
+
+  <p>
+    The WeGoSlim editorial team follows quality-focused publishing standards to create content that is accurate, transparent, and valuable for readers. Our goal is to explain wellness products and nutrition topics in a simple way while following responsible health communication practices and modern EEAT principles.
+  </p>
+
+  <table class="editorial-table">
+    <thead>
+      <tr>
+        <th>Editorial Principle</th>
+        <th>Our Commitment</th>
+      </tr>
+    </thead>
+
+    <tbody>
+
+      <tr>
+        <td>Reader Education</td>
+        <td>
+          WeGoSlim content is created to educate visitors about dietary supplements, ingredients, and wellness topics. It is intended for informational purposes and should not replace professional medical advice.
+        </td>
+      </tr>
+
+      <tr>
+        <td>Research-Informed Information</td>
+        <td>
+          We review available research materials, ingredient references, and reliable wellness resources to provide balanced explanations without making unsupported health claims.
+        </td>
+      </tr>
+
+      <tr>
+        <td>Content Accuracy</td>
+        <td>
+          Product information, ingredient details, and important updates are reviewed regularly to maintain reliable and useful information for visitors.
+        </td>
+      </tr>
+
+      <tr>
+        <td>Editorial Responsibility</td>
+        <td>
+          We focus on transparent authorship, content reviews, and maintaining high-quality information standards so readers can better understand the source and purpose of published content.
+        </td>
+      </tr>
+
+      <tr>
+        <td>Affiliate Disclosure</td>
+        <td>
+          Some pages may contain affiliate links. Any commissions received do not influence our editorial opinions, research process, or commitment to providing helpful information.
+        </td>
+      </tr>
+
+      <tr>
+        <td>Continuous Improvement</td>
+        <td>
+          We regularly evaluate our content to improve readability, update information, and ensure WeGoSlim resources continue meeting user expectations and quality standards.
+        </td>
+      </tr>
+
+    </tbody>
+  </table>
+</div>
+
+<!-- Sources Used -->
+<div class="legal-section">
+
+  <h2><i class="fa-solid fa-book-open"></i> Research & Information Sources</h2>
+
+  <p>
+    WeGoSlim educational content is created using a combination of reliable wellness references, publicly available research materials, ingredient information, and trusted health education resources. These sources help us provide clear, balanced, and easy-to-understand information for readers interested in nutrition, supplements, and healthy lifestyle practices.
+  </p>
+
+
+  <div class="legal-info-row">
+
+
+    <div class="legal-info-card">
+      <i class="fa-solid fa-microscope"></i>
+      <div class="legal-info-card-text">
+        <h4>Scientific Research Resources</h4>
+        <p>
+          Available scientific publications and research materials are reviewed to better understand nutritional ingredients, plant-based compounds, and wellness-related topics discussed throughout WeGoSlim content.
+        </p>
+      </div>
+    </div>
+
+
+    <div class="legal-info-card">
+      <i class="fa-solid fa-user-doctor"></i>
+      <div class="legal-info-card-text">
+        <h4>Health & Nutrition References</h4>
+        <p>
+          Information from established health education sources and nutrition resources is considered when explaining general wellness concepts, dietary habits, and responsible supplement use.
+        </p>
+      </div>
+    </div>
+
+
+    <div class="legal-info-card">
+      <i class="fa-solid fa-leaf"></i>
+      <div class="legal-info-card-text">
+        <h4>Ingredient & Wellness Research</h4>
+        <p>
+          Botanical references, ingredient databases, and nutritional resources are reviewed to provide helpful context about naturally sourced ingredients commonly found in wellness formulas.
+        </p>
+      </div>
+    </div>
+
+
+    <div class="legal-info-card">
+      <i class="fa-solid fa-file-circle-check"></i>
+      <div class="legal-info-card-text">
+        <h4>Product Information Standards</h4>
+        <p>
+          Product details, available manufacturer information, labeling practices, and consumer-focused guidelines are reviewed to support accurate and transparent educational content.
+        </p>
+      </div>
+    </div>
+
+
+  </div>
+
+</div>
+
+
+<!-- Contact / Corrections -->
+<div class="legal-section">
+
+  <h2><i class="fa-solid fa-envelope"></i> Editorial Feedback & Corrections</h2>
+
+  <p>
+    WeGoSlim is committed to maintaining accurate, helpful, and transparent wellness information for our readers. If you notice outdated information, incorrect details, or content that requires clarification, we welcome your feedback and suggestions.
+  </p>
+
+  <p>
+    To submit an editorial correction request, share feedback, or report information that may need review, please visit our
+    <a href="./contact-us" style="color:var(--green);font-weight:700;text-decoration:underline">
+      Contact Us
+    </a>
+    page. Please include the relevant page link and details about your concern so our editorial team can properly review the information.
+  </p>
+
+
+  <div class="legal-highlight">
+
+    <strong>Our Content Commitment:</strong>
+    Every valid correction request is carefully evaluated. When updates are needed, WeGoSlim content is revised to improve accuracy, readability, transparency, and overall value for our readers.
+
+  </div>
+
+</div>
+
+
+<!-- FDA Disclaimer -->
+
+<div class="author-disclaimer">
+
+  <i class="fa-solid fa-triangle-exclamation"></i>
+
+  <p>
+
+    <strong>Health & Educational Disclaimer:</strong>
+    The information provided on the WeGoSlim website is intended for general educational purposes only. It is not designed to replace professional medical advice, diagnosis, or treatment from a qualified healthcare provider. Dietary supplements may work differently for different individuals. Always consult with a healthcare professional before using any supplement, especially if you are pregnant, nursing, managing a health condition, or currently taking prescription medications. Individual experiences, outcomes, and results may vary.
+
+  </p>
+
+</div>
+
+</div><!-- /author-body -->
+
+<!-- FOOTER -->
+<footer>
+  <div class="foot-inner">
+
+    <div>
+      <div class="foot-logo">
+        <i class="fa-solid fa-shield-heart"></i> WeGoSlim
+      </div>
+
+      <p class="foot-desc">
+        WeGoSlim is a wellness-focused dietary supplement designed to support individuals looking for convenient nutritional support as part of a balanced lifestyle. Developed with carefully selected ingredients, WeGoSlim is intended to complement healthy eating habits, regular movement, proper hydration, and consistent daily wellness routines.
+      </p>
+
+      <p class="foot-disc">
+        * These statements have not been evaluated by the Food and Drug Administration. WeGoSlim is not intended to diagnose, treat, cure, or prevent any disease. Information available on this website is provided for educational purposes only. Individual experiences may differ. Always consult a qualified healthcare professional before starting any dietary supplement.
+      </p>
+
+      <p class="foot-disc" style="margin-top:8px">
+        <strong>Content reviewed by:</strong> WeGoSlim Editorial Team. Information is regularly reviewed for accuracy, transparency, and reader value. Updated: July 2026.
+      </p>
+    </div>
+
+
+    <div class="foot-col">
+      <h5>Explore WeGoSlim</h5>
+      <ul>
+        <li><a href="https://wegoslime.com/#how-it-works">How WeGoSlim Works</a></li>
+        <li><a href="https://wegoslime.com/#ingredients">Ingredient Information</a></li>
+        <li><a href="https://wegoslime.com/#reviews">Customer Experiences</a></li>
+        <li><a href="https://wegoslime.com/#faq">Common Questions</a></li>
+      </ul>
+    </div>
+
+
+    <div class="foot-col">
+      <h5>Official WeGoSlim Store</h5>
+      <ul>
+        <li><a href="https://wegoslime.com/order" target="_blank" rel="nofollow">Order WeGoSlim</a></li>
+        <li><a href="https://wegoslime.com/order" target="_blank" rel="nofollow">Special Offers</a></li>
+        <li><a href="https://wegoslime.com/order" target="_blank" rel="nofollow">Available Packages</a></li>
+        <li><a href="https://wegoslime.com/order" target="_blank" rel="nofollow">Protected Checkout</a></li>
+      </ul>
+    </div>
+
+
+    <div class="foot-col">
+      <h5>Resources</h5>
+      <ul>
+        <li><a href="https://wegoslime.com/about">About WeGoSlim</a></li>
+        <li><a href="https://wegoslime.com/about-author">About Our Editorial Team</a></li>
+        <li><a href="https://wegoslime.com/privacy-policy">Privacy Policy</a></li>
+        <li><a href="https://wegoslime.com/terms">Terms &amp; Conditions</a></li>
+        <li><a href="https://wegoslime.com/affiliate-disclosure">Affiliate Disclosure</a></li>
+      </ul>
+    </div>
+
+  </div>
+
+
+  <div class="foot-bottom">
+
+    <p>&copy; 2026 WeGoSlim®. All Rights Reserved.</p>
+
+  </div>
+</footer>
+
+<script>
+  // Mobile nav toggle
+  document.getElementById('navBurger').addEventListener('click', function () {
+    document.getElementById('navLinks').classList.toggle('open');
+  });
+</script>
+
+</body>
+</html>

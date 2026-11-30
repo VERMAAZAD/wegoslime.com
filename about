@@ -1,0 +1,933 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+
+<title>WeGoSlim® - Weight Management | Official Website</title>
+
+<meta name="description" content="WeGoSlim is a natural weight management supplement brand built on natural ingredients, quality manufacturing, and a mission to help men feel their best every day.">
+
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta name="author" content="Emily Roberts">
+<meta name="language" content="English">
+
+<link rel="canonical" href="https://wegoslime.com/about">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="About WeGoSlim® | Our Mission, Quality & Wellness Commitment">
+<meta property="og:description" content="Discover the story behind WeGoSlim®, our ingredient philosophy, quality standards, and dedication to providing trusted wellness information for healthy weight management.">
+<meta property="og:url" content="https://wegoslime.com/about">
+<meta property="og:image" content="https://wegoslime.com/assets/images/wegoslim-three-bottle-pack.webp">
+<meta property="og:site_name" content="WeGoSlim Official">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="About WeGoSlim® | Our Mission, Quality & Wellness Commitment">
+<meta name="twitter:description" content="Explore the WeGoSlim story, our quality-first approach, carefully selected ingredients, and commitment to helping customers make informed wellness decisions.">
+<meta name="twitter:image" content="https://wegoslime.com/assets/images/wegoslim-three-bottle-pack.webp">
+
+<link rel="icon" type="image/png" href="./assets/images/favicon.webp">
+
+<!-- Organization -->
+<script type="application/ld+json">
+{
+"@context":"https://schema.org",
+"@type":"Organization",
+"@id":"https://wegoslime.com/#organization",
+"name":"WeGoSlim",
+"url":"https://wegoslime.com/",
+"logo":"https://wegoslime.com/assets/images/wegoslim-three-bottle-pack.webp",
+"image":"https://wegoslime.com/assets/images/wegoslim-banner.webp",
+"description":"WeGoSlim provides educational information about a dietary supplement formulated with carefully selected botanical ingredients to complement healthy weight management, metabolic wellness, and an active lifestyle.",
+"foundingDate":"2024",
+"contactPoint":{
+"@type":"ContactPoint",
+"contactType":"Customer Support",
+"url":"https://wegoslime.com/contact-us"
+},
+"sameAs":[
+"https://wegoslime.com/about"
+]
+}
+</script>
+
+<!-- About Page -->
+<script type="application/ld+json">
+{
+"@context":"https://schema.org",
+"@type":"AboutPage",
+"name":"About WeGoSlim",
+"url":"https://wegoslime.com/about",
+"description":"Learn about WeGoSlim, our wellness philosophy, quality standards, ingredient approach, and commitment to providing trustworthy product information.",
+"isPartOf":{
+"@type":"WebSite",
+"name":"WeGoSlim Official",
+"url":"https://wegoslime.com/"
+},
+"publisher":{
+"@id":"https://wegoslime.com/#organization"
+},
+"mainEntity":{
+"@type":"Organization",
+"name":"WeGoSlim",
+"description":"WeGoSlim is dedicated to transparency, quality-focused manufacturing, educational wellness content, and helping customers make informed purchasing decisions."
+}
+}
+</script>
+
+<!-- Breadcrumb -->
+<script type="application/ld+json">
+{
+"@context":"https://schema.org",
+"@type":"BreadcrumbList",
+"itemListElement":[
+{
+"@type":"ListItem",
+"position":1,
+"name":"Home",
+"item":"https://wegoslime.com/"
+},
+{
+"@type":"ListItem",
+"position":2,
+"name":"About WeGoSlim",
+"item":"https://wegoslime.com/about"
+}
+]
+}
+</script>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="./assets/css/styles.css"/>
+<link rel="stylesheet" href="./assets/css/pages.css"/>
+<link rel="stylesheet" href="./assets/css/about.css"/>
+
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-inner">
+    <a href="https://wegoslime.com/" class="nav-logo">WeGoSlim</a>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="https://wegoslime.com/#how-it-works">How It Works</a></li>
+      <li><a href="https://wegoslime.com/#ingredients">Ingredients</a></li>
+      <li><a href="https://wegoslime.com/#reviews">Reviews</a></li>
+      <li><a href="https://wegoslime.com/#faq">FAQ</a></li>
+    </ul>
+
+    <div class="nav-right">
+      <a href="https://wegoslime.com/order" aria-label="Order">Order Now</a>
+      <button class="nav-burger" id="navBurger" aria-label="Toggle menu">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<!-- BREADCRUMB -->
+<div class="page-breadcrumb">
+  <div class="page-breadcrumb-inner">
+    <a href="https://wegoslime.com/">
+      <i class="fa-solid fa-house" style="font-size:13px"></i> Home
+    </a>
+    <i class="fa-solid fa-chevron-right"></i>
+    <span>About WeGoSlim</span>
+  </div>
+</div>
+
+<!-- HERO -->
+<div class="page-hero">
+
+  <p class="page-eyebrow">
+    <i class="fa-solid fa-heart-pulse"></i>
+    About WeGoSlim
+  </p>
+
+  <h1>Supporting Healthy Lifestyle Choices With Trusted Daily Nutrition</h1>
+
+  <p class="page-hero-sub">
+    WeGoSlim is designed for adults who want a convenient dietary supplement to complement healthy weight management and everyday wellness. Our philosophy centers on quality ingredients, transparent product information, and responsible wellness education. By combining WeGoSlim with balanced nutrition, regular physical activity, and healthy daily habits, individuals can build a sustainable routine that supports their long-term wellness goals.
+  </p>
+  <a href="https://wegoslime.com/order" class="proof-btn" target="_blank" rel="nofollow" style="margin: 10px auto;">
+    <i class="fa-solid fa-cart-plus"></i>
+    View Official WeGoSlim Pricing
+  </a>
+
+  <div class="about-hero-pills">
+    <span class="about-hero-pill">
+      <i class="fa-solid fa-seedling"></i>
+      Plant-Based Ingredients
+    </span>
+
+    <span class="about-hero-pill">
+      <i class="fa-solid fa-award"></i>
+      Quality Manufacturing
+    </span>
+
+    <span class="about-hero-pill">
+      <i class="fa-solid fa-shield-check"></i>
+      180-Day Satisfaction Guarantee
+    </span>
+
+    <span class="about-hero-pill">
+      <i class="fa-solid fa-book-open"></i>
+      Honest Wellness Information
+    </span>
+  </div>
+
+</div>
+
+<section class="ps-root">
+  <h2 class="ps-headline">
+    Choose The WeGoSlim Package That Fits Your Goals<br>
+    <span>Unlock Exclusive Savings, Bonus Gifts &amp; Official Website Pricing</span>
+  </h2>
+
+  <div class="ps-arrow">
+    <svg viewBox="0 0 36 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <line x1="18" y1="0" x2="18" y2="8" stroke="#0d2340" stroke-width="3" stroke-linecap="round"></line>
+      <line x1="18" y1="6" x2="18" y2="14" stroke="#0d2340" stroke-width="3" stroke-linecap="round"></line>
+      <line x1="18" y1="12" x2="18" y2="20" stroke="#0d2340" stroke-width="3" stroke-linecap="round"></line>
+      <polygon points="18,48 2,24 34,24" fill="#0d2340"></polygon>
+    </svg>
+  </div>
+
+  <div class="ps-grid">
+
+    <!-- 2 BOTTLES -->
+    <div class="ps-card">
+      <div class="ps-card-header" style="width:100%">
+        <h3>2 BOTTLES</h3>
+        <p>60 Day Supply</p>
+      </div>
+      <div class="ps-card-inner">
+        <div class="ps-img-wrap">
+          <img src="./assets/images/wegoslim-two-bottle-pack.webp" class="pc-img" alt="WeGoSlim 2 Bottle Package">
+        </div>
+        <div class="ps-price">
+          <div class="ps-price-big"><sup>$</sup>79<sub>/Bottle</sub></div>
+        </div>
+        <p class="ps-shipping">Save $240 • Convenient Starter Package</p>
+        <button class="ps-btn" onclick="window.open('https://wegoslime.com/order','_blank')">Get WeGoSlim Today</button>
+        <div class="ps-payments">
+          <img src="./assets/images/cards_cc.webp" alt="secure payment methods">
+        </div>
+        <p class="ps-total">$158 Total</p>
+      </div>
+    </div>
+
+    <!-- 6 BOTTLES -->
+    <div class="ps-card ps-card-featured">
+      <div class="ps-best-badge">MOST POPULAR</div>
+      <div class="ps-card-header ps-card-header-gold" style="width:100%">
+        <h3>6 BOTTLES</h3>
+        <p>180 Day Supply</p>
+      </div>
+      <div class="ps-card-inner">
+        <div class="ps-img-wrap">
+          <img src="./assets/images/wegoslim-six-bottle-pack.webp" class="pc-img" alt="WeGoSlim 6 Bottle Package">
+        </div>
+        <div class="ps-price">
+          <div class="ps-price-big"><sup>$</sup>49<sub>/Bottle</sub></div>
+        </div>
+        <div style="height:8px"></div>
+        <div class="ps-perks">
+          <div class="ps-perk ps-perk-red"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"></polyline></svg>Save Up To $900</div>
+          <div class="ps-perk ps-perk-teal"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"></polyline></svg>FREE USA Shipping</div>
+          <div class="ps-perk ps-perk-teal"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"></polyline></svg>Includes 2 FREE Bonus Books</div>
+        </div>
+        <button class="ps-btn" onclick="window.open('https://wegoslime.com/order','_blank')">Claim Maximum Savings</button>
+        <div class="ps-payments">
+          <img src="./assets/images/cards_cc.webp" alt="secure payment methods">
+        </div>
+        <p class="ps-total">$294 Total</p>
+      </div>
+    </div>
+
+    <!-- 3 BOTTLES -->
+    <div class="ps-card">
+      <div class="ps-card-header" style="width:100%">
+        <h3>3 BOTTLES</h3>
+        <p>90 Day Supply</p>
+      </div>
+      <div class="ps-card-inner">
+        <div class="ps-img-wrap">
+          <img src="./assets/images/wegoslim-three-bottle-pack.webp" class="pc-img" alt="WeGoSlim 3 Bottle Package">
+        </div>
+        <div class="ps-price">
+          <div class="ps-price-big"><sup>$</sup>69<sub>/Bottle</sub></div>
+        </div>
+        <div style="height:8px"></div>
+        <div class="ps-perks">
+          <div class="ps-perk ps-perk-teal"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"></polyline></svg>Save $390 Instantly</div>
+          <div class="ps-perk ps-perk-teal"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"></polyline></svg>90-Day Wellness Supply</div>
+        </div>
+        <button class="ps-btn" onclick="window.open('https://wegoslime.com/order','_blank')">Secure Your Bundle</button>
+        <div class="ps-payments">
+          <img src="./assets/images/cards_cc.webp" alt="secure payment methods">
+        </div>
+        <p class="ps-total">$207 Total</p>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="ps-footer">
+    <div class="ps-footer-icon">
+      <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"></circle><path d="M12 8v4m0 4h.01"></path></svg>
+    </div>
+    <p>Every WeGoSlim purchase is protected by a 60-day money-back guarantee. To ensure product authenticity, promotional pricing, bonus eligibility, and customer support access, order directly through the official WeGoSlim website. Individual results may vary, and WeGoSlim is intended to complement a healthy diet and active lifestyle.</p>
+  </div>
+</section>
+
+<!-- OUR STORY -->
+<div class="story-wrap">
+
+  <div class="story-img-block">
+    <div class="story-img-main">
+      <img src="./assets/images/wegoslim-two-bottle-pack.jpg" alt="WeGoSlim Weight Management Formula" loading="lazy"/>
+    </div>
+
+    <div class="story-img-badge">
+      <span class="story-img-badge-num">180</span>
+      <span class="story-img-badge-label">Day Satisfaction<br>Guarantee</span>
+    </div>
+  </div>
+
+  <div class="story-text">
+
+    <p class="s-tag">
+      <i class="fa-solid fa-book-open" style="margin-right:6px"></i>
+      Our Mission
+    </p>
+
+    <h2>The Vision Behind WeGoSlim</h2>
+
+    <p>
+      WeGoSlim was created with a simple goal: to provide adults with a convenient nutritional supplement that fits naturally into a healthy lifestyle. Instead of promoting unrealistic shortcuts, the formula is intended to complement balanced eating habits, regular exercise, proper hydration, and consistent wellness routines that support long-term weight management.
+    </p>
+
+    <p>
+      Every aspect of WeGoSlim reflects our commitment to quality, transparency, and informed decision-making. We focus on carefully selected botanical ingredients, clear product information, and educational resources that help customers understand how dietary supplements can become part of a broader wellness plan.
+    </p>
+
+    <p>
+      We believe lasting wellness comes from consistency rather than quick fixes. That's why WeGoSlim emphasizes responsible supplementation, customer satisfaction, and quality-focused manufacturing standards while encouraging healthy daily habits that support overall well-being and an active lifestyle.
+    </p>
+
+    <div class="trust-strip" style="margin-top:20px">
+      <span class="trust-badge"><i class="fa-solid fa-award"></i> Trusted Quality Standards</span>
+      <span class="trust-badge"><i class="fa-solid fa-flask"></i> Carefully Selected Botanical Blend</span>
+      <span class="trust-badge"><i class="fa-solid fa-heart"></i> Daily Wellness Support</span>
+    </div>
+
+  </div>
+
+</div>
+
+<!-- MISSION & VALUES -->
+<section class="mission-section">
+  <div class="mission-inner">
+
+    <p class="s-tag center">
+      <i class="fa-solid fa-bullseye" style="margin-right:6px"></i>
+      Our Commitment
+    </p>
+
+    <h2 class="s-heading center">The Core Values Behind Every WeGoSlim Formula</h2>
+
+    <p class="s-sub center">
+      At WeGoSlim, our mission is to promote responsible wellness through quality nutrition, transparent information, and customer-focused support. We believe that sustainable weight management begins with healthy daily choices, and our formula is designed to complement—not replace—a balanced lifestyle.
+    </p>
+
+    <div class="mission-grid">
+
+      <div class="mission-card">
+        <div class="mission-card-icon">
+          <i class="fa-solid fa-book-open"></i>
+        </div>
+
+        <h3>Clear & Honest Information</h3>
+
+        <p>
+          WeGoSlim provides straightforward product details, ingredient information, and usage guidance so customers can confidently understand what they're purchasing and make informed wellness decisions.
+        </p>
+      </div>
+
+      <div class="mission-card">
+        <div class="mission-card-icon">
+          <i class="fa-solid fa-seedling"></i>
+        </div>
+
+        <h3>Botanical Ingredient Selection</h3>
+
+        <p>
+          Our formula features carefully chosen plant-based ingredients commonly used in modern nutritional supplements to support healthy metabolism, daily wellness, and active lifestyle goals.
+        </p>
+      </div>
+
+      <div class="mission-card">
+        <div class="mission-card-icon">
+          <i class="fa-solid fa-heart-pulse"></i>
+        </div>
+
+        <h3>Wellness Beyond Supplements</h3>
+
+        <p>
+          We encourage balanced nutrition, regular exercise, quality sleep, proper hydration, and consistent daily habits because lasting wellness comes from an overall healthy lifestyle.
+        </p>
+      </div>
+
+      <div class="mission-card">
+        <div class="mission-card-icon">
+          <i class="fa-solid fa-award"></i>
+        </div>
+
+        <h3>Quality-Focused Production</h3>
+
+        <p>
+          WeGoSlim is produced with an emphasis on manufacturing quality, ingredient consistency, and dependable production standards to help deliver a reliable dietary supplement experience.
+        </p>
+      </div>
+
+      <div class="mission-card">
+        <div class="mission-card-icon">
+          <i class="fa-solid fa-handshake-angle"></i>
+        </div>
+
+        <h3>Customer Confidence</h3>
+
+        <p>
+          We strive to create a positive experience through educational resources, responsive customer support, secure ordering, and transparent product information from start to finish.
+        </p>
+      </div>
+
+      <div class="mission-card">
+        <div class="mission-card-icon">
+          <i class="fa-solid fa-chart-line"></i>
+        </div>
+
+        <h3>Sustainable Lifestyle Support</h3>
+
+        <p>
+          Instead of promising unrealistic outcomes, WeGoSlim is designed to become part of a long-term wellness routine that supports healthy habits, consistency, and everyday nutritional balance.
+        </p>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- STATS BANNER -->
+<div class="about-stats-banner">
+  <div class="about-stats-inner">
+
+    <div class="about-stat">
+      <div class="about-stat-num">8+</div>
+      <div class="about-stat-label">Carefully Selected Botanical Ingredients</div>
+    </div>
+
+    <div class="about-stat">
+      <div class="about-stat-num">180</div>
+      <div class="about-stat-label">Day Satisfaction Guarantee</div>
+    </div>
+
+    <div class="about-stat">
+      <div class="about-stat-num">Daily</div>
+      <div class="about-stat-label">Weight Management & Wellness Support</div>
+    </div>
+
+    <div class="about-stat">
+      <div class="about-stat-num">GMP</div>
+      <div class="about-stat-label">Quality-Focused Manufacturing</div>
+    </div>
+
+  </div>
+</div>
+
+<!-- INGREDIENT PROMISE -->
+<div class="ingr-promise-wrap">
+  <div>
+
+    <p class="s-tag">
+      <i class="fa-solid fa-seedling" style="margin-right:6px"></i>
+      The WeGoSlim Blend
+    </p>
+
+    <h2 class="s-heading">
+      A Carefully Crafted Botanical Formula To Support Your Healthy Lifestyle
+    </h2>
+
+    <p style="font-size:17px;color:var(--muted);line-height:1.85;margin-bottom:18px">
+      WeGoSlim combines a science-inspired blend of botanical extracts and naturally sourced ingredients selected for their complementary roles in daily wellness. The formula is designed to fit alongside nutritious eating habits, regular exercise, and healthy lifestyle choices, providing convenient nutritional support for adults focused on long-term weight management and overall well-being.
+    </p>
+
+    <ul class="ingr-promise-list">
+
+      <li>
+        <i class="fa-solid fa-circle-check"></i>
+        <span><strong>African Mango Extract</strong> — A plant-based ingredient commonly included in wellness supplements formulated to complement healthy weight management, appetite awareness, and metabolic balance as part of an active lifestyle.</span>
+      </li>
+
+      <li>
+        <i class="fa-solid fa-circle-check"></i>
+        <span><strong>Berberine Root</strong> — A naturally occurring botanical compound frequently used in nutritional formulas that support healthy metabolic function and overall daily wellness.</span>
+      </li>
+
+      <li>
+        <i class="fa-solid fa-circle-check"></i>
+        <span><strong>Cayenne Pepper Extract</strong> — Naturally rich in capsaicin, this botanical is widely featured in wellness supplements designed to complement healthy metabolism and active living.</span>
+      </li>
+
+      <li>
+        <i class="fa-solid fa-circle-check"></i>
+        <span><strong>Holy Basil Extract</strong> — A traditional adaptogenic herb valued for supporting everyday wellness, balance, and healthy stress management as part of a balanced lifestyle.</span>
+      </li>
+
+      <li>
+        <i class="fa-solid fa-circle-check"></i>
+        <span><strong>Olive Leaf & Citrus Bioflavonoids</strong> — Naturally occurring plant compounds selected to complement antioxidant activity and support overall wellness within the complete WeGoSlim formula.</span>
+      </li>
+
+      <li>
+        <i class="fa-solid fa-circle-check"></i>
+        <span><strong>Complete Botanical Wellness Blend</strong> — WeGoSlim brings together carefully selected plant ingredients to provide convenient daily nutritional support that works alongside healthy habits, balanced nutrition, and regular physical activity.</span>
+      </li>
+
+    </ul>
+
+    <a href="https://wegoslime.com/#ingredients"
+       style="display:inline-flex;align-items:center;gap:8px;font-size:16px;font-weight:800;color:var(--green);text-decoration:underline;text-underline-offset:3px;margin-top:8px">
+      <i class="fa-solid fa-flask-vial"></i>
+      Explore The Complete WeGoSlim Ingredient List
+    </a>
+
+  </div>
+
+  <div class="ingr-promise-img">
+    <img src="./assets/images/wegoslim-three-bottle-pack.webp"
+         alt="WeGoSlim Botanical Wellness Formula"
+         loading="lazy"/>
+  </div>
+</div>
+
+<!-- MANUFACTURING STANDARDS -->
+<section class="manufacturing-section">
+  <div class="manufacturing-inner">
+
+    <p class="s-tag center">
+      <i class="fa-solid fa-industry" style="margin-right:6px"></i>
+      Quality Commitment
+    </p>
+
+    <h2 class="s-heading center">
+      The Quality Standards Behind Every Bottle Of WeGoSlim
+    </h2>
+
+    <p class="s-sub center">
+      WeGoSlim is developed with a focus on ingredient quality, manufacturing consistency, and customer confidence. From selecting botanical ingredients to final packaging, every stage is designed to support a dependable supplement experience while maintaining high standards of product integrity and transparency.
+    </p>
+
+    <div class="manufacturing-grid">
+
+      <div class="mfg-card">
+        <div class="mfg-icon">
+          <i class="fa-solid fa-award"></i>
+        </div>
+
+        <div class="mfg-text">
+          <h4>Quality-Focused Manufacturing</h4>
+          <p>
+            WeGoSlim is produced using recognized manufacturing practices that emphasize product consistency, cleanliness, and careful quality control throughout the production process.
+          </p>
+        </div>
+      </div>
+
+
+      <div class="mfg-card">
+        <div class="mfg-icon">
+          <i class="fa-solid fa-seedling"></i>
+        </div>
+
+        <div class="mfg-text">
+          <h4>Premium Botanical Ingredients</h4>
+          <p>
+            Every ingredient is thoughtfully selected to complement the complete formula, creating a balanced blend that supports healthy metabolism, everyday wellness, and an active lifestyle.
+          </p>
+        </div>
+      </div>
+
+
+      <div class="mfg-card">
+        <div class="mfg-icon">
+          <i class="fa-solid fa-shield-heart"></i>
+        </div>
+
+        <div class="mfg-text">
+          <h4>Commitment To Transparency</h4>
+          <p>
+            We prioritize clear product information, responsible ingredient selection, and accurate labeling so customers can make informed wellness decisions with greater confidence.
+          </p>
+        </div>
+      </div>
+
+
+      <div class="mfg-card">
+        <div class="mfg-icon">
+          <i class="fa-solid fa-box-open"></i>
+        </div>
+
+        <div class="mfg-text">
+          <h4>Reliable Product Consistency</h4>
+          <p>
+            Consistent production standards help ensure that every bottle of WeGoSlim delivers the same carefully prepared formula, making it easy to include in a long-term daily wellness routine.
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+<!-- MEET THE RESEARCHER -->
+<section class="team-section">
+  <div class="team-inner">
+
+    <p class="s-tag center">
+      <i class="fa-solid fa-user-graduate" style="margin-right:6px"></i>
+      Editorial Commitment
+    </p>
+
+    <h2 class="s-heading center">
+      The Wellness Content Expert Behind Our WeGoSlim Resources
+    </h2>
+
+    <p class="s-sub center">
+      Our WeGoSlim educational content is created to help readers better understand dietary supplements, botanical ingredients, healthy weight management, and balanced lifestyle practices. Every page is developed with a strong commitment to factual accuracy, transparency, and user-focused wellness education.
+    </p>
+
+    <div class="team-card-large">
+
+      <div class="team-avatar-lg">ER</div>
+
+      <div class="team-info">
+
+        <h3>Emily Roberts</h3>
+
+        <p class="team-role">
+          <i class="fa-solid fa-book-medical" style="margin-right:5px"></i>
+          Wellness Research Writer & Nutritional Supplement Content Specialist
+        </p>
+
+        <p>
+          Emily Roberts specializes in researching botanical ingredients, nutrition science, dietary supplements, and healthy lifestyle topics. Her work focuses on transforming scientific research into practical, easy-to-understand information that helps readers make informed decisions about wellness products such as WeGoSlim.
+        </p>
+
+        <p>
+          Every WeGoSlim article follows a structured editorial review process that prioritizes balanced information, ingredient transparency, and responsible wellness communication. Our goal is to educate readers with trustworthy, easy-to-read content that follows Google EEAT principles while avoiding exaggerated or misleading health claims.
+        </p>
+
+        <div class="team-badges">
+          <span class="team-badge-pill"><i class="fa-solid fa-microscope"></i> Botanical Ingredient Research</span>
+          <span class="team-badge-pill"><i class="fa-solid fa-book-open"></i> Evidence-Informed Content</span>
+          <span class="team-badge-pill"><i class="fa-solid fa-clipboard-check"></i> Editorial Quality Review</span>
+          <span class="team-badge-pill"><i class="fa-solid fa-shield-halved"></i> Transparent Wellness Education</span>
+        </div>
+
+        <div style="margin-top:16px">
+          <a href="./about-author" style="font-size:16px;font-weight:800;color:var(--green);text-decoration:underline;text-underline-offset:3px;display:inline-flex;align-items:center;gap:7px">
+            <i class="fa-solid fa-arrow-right"></i>
+            Discover Our Editorial Guidelines
+          </a>
+        </div>
+
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- GUARANTEE -->
+<div class="guarantee-section">
+  <div class="guarantee-inner">
+
+    <div class="guarantee-icon">
+      <i class="fa-solid fa-shield-halved"></i>
+    </div>
+
+    <h2>180-Day Customer Satisfaction Guarantee</h2>
+
+    <p>
+      Every eligible purchase made through the official WeGoSlim website is protected by a 180-day customer satisfaction guarantee provided by the manufacturer. This policy allows customers to try WeGoSlim with added confidence while enjoying access to official customer support and genuine product quality. For complete eligibility requirements and refund details, please review the manufacturer's official guarantee policy before ordering.
+    </p>
+
+  </div>
+</div>
+<!-- ABOUT PAGE FAQ -->
+<section class="section faq-section">
+  <div class="section-inner">
+
+    <p class="s-tag center">
+      <i class="fa-solid fa-circle-question" style="margin-right:6px"></i>
+      WeGoSlim Frequently Asked Questions
+    </p>
+
+    <h2 class="s-heading center">
+      Frequently Asked Questions About WeGoSlim
+    </h2>
+
+    <p class="s-sub center" style="margin-bottom:40px">
+      Find helpful answers to common questions about WeGoSlim, including how it fits into a healthy lifestyle, ingredient quality, recommended use, ordering, shipping, and customer satisfaction. Our goal is to provide clear and reliable information so you can shop with confidence.
+    </p>
+
+    <div class="about-faq-list faq-list">
+
+      <div class="faq-item">
+        <button class="faq-btn" onclick="toggleFaq(this)">
+          What is WeGoSlim?<i class="fa-solid fa-plus"></i>
+        </button>
+        <div class="faq-answer">
+          WeGoSlim is a daily dietary supplement created to complement healthy weight management and overall wellness. It features a blend of carefully selected ingredients that work best when combined with balanced nutrition, regular physical activity, and consistent healthy habits.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-btn" onclick="toggleFaq(this)">
+          How does WeGoSlim fit into a healthy lifestyle?<i class="fa-solid fa-plus"></i>
+        </button>
+        <div class="faq-answer">
+          WeGoSlim is designed to support your existing wellness routine rather than replace healthy habits. Following the recommended daily serving while maintaining nutritious eating, exercise, hydration, and quality sleep can help you stay committed to your long-term health goals.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-btn" onclick="toggleFaq(this)">
+          What ingredients are included in WeGoSlim?<i class="fa-solid fa-plus"></i>
+        </button>
+        <div class="faq-answer">
+          WeGoSlim contains a blend of naturally sourced ingredients selected for inclusion in a daily wellness formula. For the complete ingredient list, serving information, and allergen details, always review the official product label before use.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-btn" onclick="toggleFaq(this)">
+          Who can use WeGoSlim?<i class="fa-solid fa-plus"></i>
+        </button>
+        <div class="faq-answer">
+          WeGoSlim is intended for healthy adults seeking nutritional support as part of a balanced lifestyle. If you are pregnant, nursing, under medical supervision, or taking prescription medications, consult your healthcare provider before using any dietary supplement.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-btn" onclick="toggleFaq(this)">
+          How should I take WeGoSlim?<i class="fa-solid fa-plus"></i>
+        </button>
+        <div class="faq-answer">
+          Follow the daily serving instructions provided on the official WeGoSlim label. Taking the supplement consistently each day, together with healthy lifestyle choices, is recommended for the best overall experience.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-btn" onclick="toggleFaq(this)">
+          How long should I use WeGoSlim?<i class="fa-solid fa-plus"></i>
+        </button>
+        <div class="faq-answer">
+          Since wellness goals vary from person to person, many customers choose to use WeGoSlim consistently for an extended period while maintaining healthy daily habits. Individual experiences and timelines may differ.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-btn" onclick="toggleFaq(this)">
+          Is WeGoSlim manufactured under quality standards?<i class="fa-solid fa-plus"></i>
+        </button>
+        <div class="faq-answer">
+          According to the manufacturer, WeGoSlim is produced in facilities that follow recognized quality manufacturing practices with an emphasis on ingredient consistency, product quality, and customer confidence.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-btn" onclick="toggleFaq(this)">
+          Where can I buy authentic WeGoSlim?<i class="fa-solid fa-plus"></i>
+        </button>
+        <div class="faq-answer">
+          To help ensure product authenticity, current promotional pricing, customer support, and eligibility for the manufacturer's satisfaction guarantee, purchase WeGoSlim directly from the official website.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-btn" onclick="toggleFaq(this)">
+          Does WeGoSlim include a money-back guarantee?<i class="fa-solid fa-plus"></i>
+        </button>
+        <div class="faq-answer">
+          Yes. Official WeGoSlim purchases are backed by a 180-day money-back guarantee. Customers should review the official refund policy for complete return instructions, eligibility requirements, and applicable terms.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-btn" onclick="toggleFaq(this)">
+          How is my WeGoSlim order shipped?<i class="fa-solid fa-plus"></i>
+        </button>
+        <div class="faq-answer">
+          Shipping times depend on your delivery location and carrier availability. Once your order has been processed, tracking details are generally provided so you can follow your shipment until it arrives.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-btn" onclick="toggleFaq(this)">
+          Can WeGoSlim replace diet and exercise?<i class="fa-solid fa-plus"></i>
+        </button>
+        <div class="faq-answer">
+          No. WeGoSlim is intended to complement—not replace—a healthy lifestyle. Balanced nutrition, regular physical activity, adequate hydration, and quality sleep remain essential parts of long-term wellness.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-btn" onclick="toggleFaq(this)">
+          Why do customers choose WeGoSlim?<i class="fa-solid fa-plus"></i>
+        </button>
+        <div class="faq-answer">
+          Many customers appreciate WeGoSlim because it offers a convenient daily wellness formula, carefully selected ingredients, flexible package options, secure ordering, and a generous 180-day satisfaction guarantee from the official website.
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- BOTTOM CTA -->
+<div class="about-cta-section">
+
+  <h2>Start Your Wellness Journey With WeGoSlim Today</h2>
+
+  <p>
+    Whether you're beginning a healthier lifestyle or building on your current routine, WeGoSlim offers convenient daily nutritional support designed to complement balanced eating, regular exercise, and long-term wellness goals. Explore the official package options and choose the one that best matches your lifestyle.
+  </p>
+
+  <div class="about-cta-btns">
+
+    <a href="https://wegoslime.com/order" class="about-cta-primary" target="_blank" rel="nofollow">
+      <i class="fa-solid fa-bag-shopping"></i> Order Official WeGoSlim
+    </a>
+
+    <a href="https://wegoslime.com/#ingredients" class="about-cta-ghost">
+      <i class="fa-solid fa-leaf"></i> View Ingredient Details
+    </a>
+
+  </div>
+
+  <div class="bottom-guarantee" style="margin-top:28px">
+
+    <div class="b-g-item">
+      <i class="fa-solid fa-shield-halved"></i> 180-Day Satisfaction Guarantee
+    </div>
+
+    <div class="b-g-item">
+      <i class="fa-solid fa-truck-fast"></i> Secure & Fast Delivery
+    </div>
+
+    <div class="b-g-item">
+      <i class="fa-solid fa-lock"></i> Safe Encrypted Checkout
+    </div>
+
+  </div>
+
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="foot-inner">
+
+    <div>
+      <div class="foot-logo">
+        <i class="fa-solid fa-leaf"></i> WeGoSlim
+      </div>
+
+      <p class="foot-desc">
+        WeGoSlim is a modern dietary supplement created to support healthy weight management, balanced metabolism, and everyday wellness. Formulated with carefully selected ingredients, WeGoSlim is designed to complement a healthy lifestyle that includes mindful nutrition, regular movement, proper hydration, and consistent wellness habits.
+      </p>
+
+      <p class="foot-disc">
+        * These statements have not been evaluated by the Food and Drug Administration (FDA). WeGoSlim is not intended to diagnose, treat, cure, or prevent any disease. Results may vary between individuals. Consult your healthcare professional before using any dietary supplement, especially if you are pregnant, nursing, have a medical condition, or currently take prescription medications.
+      </p>
+
+      <p class="foot-disc" style="margin-top:8px">
+        <strong>Editorial Notice:</strong> All content is independently researched and created with a focus on accuracy, transparency, and providing helpful wellness information. Updated July 2026.
+      </p>
+    </div>
+
+
+    <div class="foot-col">
+      <h5>Explore</h5>
+      <ul>
+        <li><a href="https://wegoslime.com/#how-it-works">How WeGoSlim Works</a></li>
+        <li><a href="https://wegoslime.com/#ingredients">WeGoSlim Ingredients</a></li>
+        <li><a href="https://wegoslime.com/#reviews">Customer Experiences</a></li>
+        <li><a href="https://wegoslime.com/#faq">WeGoSlim FAQs</a></li>
+      </ul>
+    </div>
+
+
+    <div class="foot-col">
+      <h5>Official Store</h5>
+      <ul>
+        <li><a href="https://wegoslime.com/order" target="_blank" rel="nofollow">Official WeGoSlim Website</a></li>
+        <li><a href="https://wegoslime.com/order" target="_blank" rel="nofollow">Special Offers</a></li>
+        <li><a href="https://wegoslime.com/order" target="_blank" rel="nofollow">Bottle Packages</a></li>
+        <li><a href="https://wegoslime.com/order" target="_blank" rel="nofollow">Order WeGoSlim</a></li>
+      </ul>
+    </div>
+
+
+    <div class="foot-col">
+      <h5>Resources</h5>
+      <ul>
+        <li><a href="https://wegoslime.com/about">About WeGoSlim</a></li>
+        <li><a href="https://wegoslime.com/about-author">About Our Editorial Team</a></li>
+        <li><a href="https://wegoslime.com/privacy-policy">Privacy Policy</a></li>
+        <li><a href="https://wegoslime.com/terms">Terms &amp; Conditions</a></li>
+        <li><a href="https://wegoslime.com/affiliate-disclosure">Affiliate Disclosure</a></li>
+      </ul>
+    </div>
+
+
+  </div>
+
+
+  <div class="foot-bottom">
+
+    <p>&copy; 2026 WeGoSlim®. All Rights Reserved.</p>
+
+  </div>
+</footer>
+
+<script>
+// Mobile nav toggle
+document.getElementById('navBurger').addEventListener('click', function () {
+  const nav = document.getElementById('navLinks');
+  nav.classList.toggle('open');
+  this.querySelector('i').className = nav.classList.contains('open') ? 'fa-solid fa-xmark' : 'fa-solid fa-bars';
+});
+
+// FAQ accordion (matches index pattern)
+function toggleFaq(btn) {
+  const answer = btn.nextElementSibling;
+  const isOpen = btn.classList.contains('open');
+
+  // Close all
+  document.querySelectorAll('.faq-btn.open').forEach(b => {
+    b.classList.remove('open');
+    b.nextElementSibling.classList.remove('open');
+  });
+
+  if (!isOpen) {
+    btn.classList.add('open');
+    answer.classList.add('open');
+  }
+}
+</script>
+
+</body>
+</html>

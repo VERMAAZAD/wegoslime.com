@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://wegoslime.com/sitemap.xml
